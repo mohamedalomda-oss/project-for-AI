@@ -1,0 +1,156 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-3="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#completedcourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#completedcourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#AIcourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#AIcourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#course"/>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#mathcourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#mathcourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#readyforai -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#readyforai">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#completedcourse"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#mathcourse"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#person"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#mathcourse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs201 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs201">
+        <rdf:type rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#AIcourse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#nour -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#nour">
+        <rdf:type rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+        <untitled-ontology-3:completedcourse rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs101"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#omar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#omar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+        <untitled-ontology-3:completedcourse rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs201"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#sara -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#sara">
+        <rdf:type rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#student"/>
+        <untitled-ontology-3:completedcourse rdf:resource="http://www.semanticweb.org/compufayez/ontologies/2026/11/untitled-ontology-3#cs101"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
